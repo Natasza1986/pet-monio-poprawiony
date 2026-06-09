@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monio</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="pet-card">
+      <h1><%= pet.name %></h1>
+
+      <img class="pet-image" src="/images/<%= mood %>.png" alt="Nastrój zwierzaka: <%= mood %>">
+
+      <div class="actions">
+        <form method="POST" action="/feed">
+          <button type="submit">Misio żelki</button>
+        </form>
+
+        <form method="POST" action="/pet">
+          <button type="submit">Głasku głasku</button>
+        </form>
+
+        <form method="POST" action="/coffee">
+          <button type="submit">Monster Energy Drink</button>
+        </form>
+      </div>
+
+      <div class="stats">
+        <p>Głód: <strong><%= pet.hunger %></strong></p>
+        <p>Szczęście: <strong><%= pet.happiness %></strong></p>
+        <p>Energia: <strong><%= pet.energy %></strong></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
